@@ -37,6 +37,8 @@
             display: flex;
             flex-direction: column;
             gap: .5rem;
+            max-width: 1080px;
+            margin: auto;
         }
 
         /* > significa filho direto, ou seja: header é filho direto de #wrap*/
@@ -81,7 +83,22 @@
         }
 
         #wrap>nav {
-            background-color: yellow;
+            background-color: orange;
+            display: flex;
+            align-items: center;
+            justify-content: end;
+        }
+
+        #wrap>nav a {
+            text-decoration: none;
+            color: black;
+            padding: 1rem;
+            transition: .2s;
+        }
+
+        #wrap>nav a:hover {
+            background-color: white;
+            color: black;
         }
 
         #wrap>main {
@@ -143,10 +160,10 @@
         </header>
 
         <nav>
-            <a href="#Início"><span>Início</span></a>
-            <a href="#Listagem"><span>Listagem</span></a>
-            <a href="#Contato"><span>Contato</span></a>
-            <a href="#Sobre"><span>Sobre</span></a>
+            <a href="#Início"><i class="fa-solid fa-paw"></i><span>Início</span></a>
+            <a href="#Listagem"><i class="fa-solid fa-shield-cat"></i><span>Listagem</span></a>
+            <a href="#Contato"><i class="fa-solid fa-envelope"></i><span>Contato</span></a>
+            <a href="#Sobre"><i class="fa-solid fa-circle-info"></i><span>Sobre</span></a>
         </nav>
 
         <main>
