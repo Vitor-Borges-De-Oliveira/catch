@@ -4,8 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Pode importar o CSS do Font Awesome assim também:
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+     -->
     <title>CatCh</title>
     <style>
+
+        /* Importa o CSS do Font Awesome */
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css');
+
         * {
             box-sizing: border-box;
             outline: none;
@@ -34,9 +41,43 @@
 
         /* > significa filho direto, ou seja: header é filho direto de #wrap*/
         #wrap>header {
-            background-color: grey;
+            background-color: black;
             color: white;
-            padding: 2rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 4rem;
+            color: white;
+            margin: .5rem;
+        }
+
+        .title {
+            margin: 0;
+            font-family: monospace;
+            font-weight: normal;
+            font-size: 2rem;
+        }
+
+        .title strong {
+            color: orange;
+        }
+
+        .title small {
+            display: block;
+            font-size: .75rem;
+            letter-spacing: .05rem;
+        }
+
+        .title span {
+            letter-spacing: .20rem;
+            font-size: 2.5rem;
+        }
+
+        #wrap>header a {
+            text-decoration: none;
+            color: white;
         }
 
         #wrap>nav {
@@ -86,10 +127,23 @@
     <div id="wrap">
 
 
-        <header>Cabeçalho</header>
+        <header>
+            <a href="#Início"><i class="logo fa-solid fa-cat fa-fw"></i></a>
+            <a href="#Início">
+                <h1 class="title">
+
+                    <span><strong>Cat</strong>CH</span>
+
+                    <small>Categorizando tudo</small>
+                </h1>
+            </a>
+
+
+
+        </header>
 
         <nav>
-            <a href="#Inicio"><span>Início</span></a>
+            <a href="#Início"><span>Início</span></a>
             <a href="#Listagem"><span>Listagem</span></a>
             <a href="#Contato"><span>Contato</span></a>
             <a href="#Sobre"><span>Sobre</span></a>
