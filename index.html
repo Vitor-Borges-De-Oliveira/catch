@@ -60,7 +60,8 @@
             padding: 1rem;
         }
 
-        .header-search input, .header-search button {
+        .header-search input,
+        .header-search button {
             /* Herda a fonte e o tamanho da fonte do body */
             font-family: inherit;
             font-size: inherit;
@@ -112,25 +113,6 @@
             color: white;
         }
 
-        #wrap>nav {
-            background-color: orange;
-            display: flex;
-            align-items: center;
-            justify-content: end;
-        }
-
-        #wrap>nav a {
-            text-decoration: none;
-            color: black;
-            padding: 1rem;
-            transition: .2s;
-        }
-
-        #wrap>nav a:hover {
-            background-color: white;
-            color: black;
-        }
-
         #wrap>main {
             background-color: orange;
             color: white;
@@ -155,6 +137,39 @@
             background-color: red;
         }
 
+        /* Menu principal */
+        #wrap>nav {
+            background-color: orange;
+            display: flex;
+            align-items: center;
+            justify-content: end;
+        }
+
+        #wrap>nav a {
+            text-decoration: none;
+            color: black;
+            padding: 1rem;
+            transition: .2s;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: .45rem;
+        }
+
+        #wrap>nav a i {
+            font-size: 2rem;
+        }
+
+        #wrap>nav a:hover {
+            background-color: white;
+            color: black;
+        }
+
+        #wrap>nav a:first-child {
+            margin-right: auto;
+        }
+
+
         /* Media Queries - Telas maiores 768px*/
         @media screen and (min-width: 768px) {
             #wrap>main {
@@ -173,7 +188,17 @@
                 flex-direction: row;
                 justify-content: space-between;
             }
+
+            #wrap>nav a {
+                flex-direction: row;
+                gap: .25rem;
+            }
+
+            #wrap>nav a i {
+                font-size: 1.25rem;        
+            }
         }
+
     </style>
 </head>
 
@@ -206,10 +231,11 @@
         </header>
 
         <nav>
-            <a href="#Início"><i class="fa-solid fa-paw"></i><span>Início</span></a>
-            <a href="#Listagem"><i class="fa-solid fa-shield-cat"></i><span>Listagem</span></a>
-            <a href="#Contato"><i class="fa-solid fa-envelope"></i><span>Contato</span></a>
-            <a href="#Sobre"><i class="fa-solid fa-circle-info"></i><span>Sobre</span></a>
+            <a href="#Início"><i class="fa-solid fa-paw fa-fw"></i><span>Início</span></a>
+            <a href="#Listagem"><i class="fa-solid fa-shield-cat fa-fw"></i><span>Listagem</span></a>
+            <a href="#Contato"><i class="fa-solid fa-envelope fa-fw"></i><span>Contato</span></a>
+            <a href="#Sobre"><i class="fa-solid fa-circle-info fa-fw"></i><span>Sobre</span></a>
+            <!-- <a href="#Login"><i class="fa-solid fa-arrow-right-to-bracket fa-fw"></i><span>Login</span></a> -->
         </nav>
 
         <main>
@@ -245,7 +271,11 @@
             </aside>
         </main>
 
-        <footer>Rodapé</footer>
+        <footer>
+            <a href="#Início"><i class="fa-solid fa-paw fa-fw"></i></a>
+            <div>&copy; 2026 Josnei</div>
+            <a href="#top"><i class="fa-solid fa-arrow-up fa-fw"></i></a>
+        </footer>
 
     </div>
 
