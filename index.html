@@ -45,7 +45,38 @@
             background-color: black;
             color: white;
             display: flex;
+            flex-direction: column;
+        }
+
+        .header-logo {
+            display: flex;
+            gap: .5rem;
             align-items: center;
+        }
+
+        .header-search {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .header-search input, .header-search button {
+            /* Herda a fonte e o tamanho da fonte do body */
+            font-family: inherit;
+            font-size: inherit;
+            border: none;
+            padding: .5rem 1rem;
+        }
+
+        .header-search input {
+            flex-grow: 1;
+            border-radius: .4rem 0 0 .4rem;
+        }
+
+        .header-search button {
+            border-radius: 0 .4rem .4rem 0;
+            padding: .5rem;
+            background-color: rgb(231 231, 231);
         }
 
         .logo {
@@ -135,6 +166,14 @@
                 flex-shrink: 0;
             }
         }
+
+        /* Media Queries - Telas maiores 575px */
+        @media screen and (min-width: 575px) {
+            #wrap>header {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
     </style>
 </head>
 
@@ -144,17 +183,25 @@
 
 
         <header>
-            <a href="#Início"><i class="logo fa-solid fa-cat fa-fw"></i></a>
-            <a href="#Início">
-                <h1 class="title">
+            <!-- Logotipo e nome do site -->
+            <div class="header-logo">
+                <a href="#Início"><i class="logo fa-solid fa-cat fa-fw"></i></a>
+                <a href="#Início">
+                    <h1 class="title">
 
-                    <span><strong>Cat</strong>CH</span>
+                        <span><strong>Cat</strong>CH</span>
 
-                    <small>Categorizando tudo</small>
-                </h1>
-            </a>
+                        <small>Categorizando tudo</small>
+                    </h1>
+                </a>
+            </div>
 
+            <!-- Formulário de pesquisa -->
 
+            <form action="" method="get" class="header-search">
+                <input type="search" name="q" placeholder="Pesquisar por...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass fa-flip-horizontal"></i></button>
+            </form>
 
         </header>
 
