@@ -1,0 +1,229 @@
+        /* Importa o CSS do Font Awesome */
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css');
+
+        * {
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        html,
+        body {
+            padding: 0;
+            margin: 0;
+            height: 100%;
+            font-family: sans-serif;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: blueviolet;
+            background-image: url(../img/preto.jpg);
+            background-attachment: fixed;
+        }
+
+        #wrap {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            max-width: 1080px;
+            min-width: 320px;
+            margin: auto;
+            padding: 0 .5rem;
+        }
+
+        /* > significa filho direto, ou seja: header é filho direto de #wrap*/
+        #wrap>header {
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid white;
+            border-top: none;
+            border-radius: 0 0 .4rem .4rem;
+        }
+
+        .header-logo {
+            display: flex;
+            gap: .5rem;
+            align-items: center;
+        }
+
+        .header-search {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+        }
+
+        .header-search input,
+        .header-search button {
+            /* Herda a fonte e o tamanho da fonte do body */
+            font-family: inherit;
+            font-size: inherit;
+            border: none;
+            padding: .5rem 1rem;
+        }
+
+        .header-search input {
+            flex-grow: 1;
+            border-radius: .4rem 0 0 .4rem;
+        }
+
+        .header-search button {
+            border-radius: 0 .4rem .4rem 0;
+            padding: .5rem;
+            background-color: rgb(231 231, 231);
+        }
+
+        .logo {
+            font-size: 4rem;
+            color: orange;
+            margin: .5rem;
+        }
+
+        .title {
+            margin: 0;
+            font-family: monospace;
+            font-weight: normal;
+            font-size: 2rem;
+        }
+
+        .title strong {
+            color: orange;
+        }
+
+        .title small {
+            display: block;
+            font-size: .75rem;
+            letter-spacing: .05rem;
+        }
+
+        .title span {
+            letter-spacing: .20rem;
+            font-size: 2.5rem;
+        }
+
+        #wrap>header a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #wrap>main {
+            color: white;
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            flex-grow: 1;
+        }
+
+        #wrap>main>article {
+            background-color: white;
+            color: black;
+            padding: 1rem;
+            flex-grow: 1;
+            border: 1px solid white;
+            border-radius: .4rem;
+        }
+
+        #wrap>main>aside {
+            background-color: rgb(204, 191, 167);
+            color: black;
+            padding: 1rem;
+            border: 1px solid white;
+            border-radius: .4rem;
+        }
+
+        /* Menu principal */
+        #wrap>nav {
+            background-color: orange;
+            display: flex;
+            align-items: center;
+            justify-content: end;
+            border: 1px solid white;
+            border-radius: .4rem;
+        }
+
+        #wrap>nav a {
+            text-decoration: none;
+            color: black;
+            padding: 1rem;
+            transition: .2s;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: .45rem;
+        }
+
+        #wrap>nav a i {
+            font-size: 2rem;
+        }
+
+        #wrap>nav a:hover {
+            background-color: black;
+            color: orange;
+        }
+
+        #wrap>nav a:first-child {
+            margin-right: auto;
+            border-radius: .45rem 0 0 .45rem;
+        }
+
+        #wrap>nav a:last-child {
+            border-radius: 0 .45rem .45rem 0;
+        }
+
+        #wrap>footer {
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid white;
+            border-radius: .4rem .4rem 0 0;
+        }
+
+        #wrap>footer i {
+            font-size: 2rem;
+            margin: .5rem;
+        }
+
+        #wrap>footer a {
+            color: white;
+        }
+
+        #wrap>footer a:hover {
+            color: orange;
+        }
+
+        /*************************************
+         Media Queries
+         *************************************/
+
+        /* Media Queries - Telas maiores 768px*/
+        @media screen and (min-width: 768px) {
+            #wrap>main {
+                flex-direction: row;
+            }
+
+            #wrap>main>aside {
+                flex-basis: 220px;
+                flex-shrink: 0;
+            }
+        }
+
+        /* Media Queries - Telas maiores 575px */
+        @media screen and (min-width: 575px) {
+            #wrap>header {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+
+            #wrap>nav a {
+                flex-direction: row;
+                gap: .25rem;
+            }
+
+            #wrap>nav a i {
+                font-size: 1.25rem;
+            }
+        }
